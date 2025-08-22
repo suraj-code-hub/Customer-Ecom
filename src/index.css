@@ -1,0 +1,469 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Poppins:wght@400;500&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+
+body{
+    font-family: 'poppin',sans-serif;
+}
+
+.nav{
+    background-color: blanchedalmond;
+    color: green
+}
+.main{
+  
+}
+
+.xc{
+    background-color: bisque;
+}
+
+.first-box{
+    display: flex;
+    flex-direction: row;
+    align-items:center;
+    justify-content: space-between;
+    background-color: rgb(47, 43, 43);
+    color: white;
+    padding: 6px;
+}
+
+.first-box-h3{
+    padding-left: 45px;
+    padding-left: 550px;
+}
+
+.first-box-btn{
+    display: flex;
+    align-items: center;
+    gap: 0.234rem;
+    background-color: green;
+    border-radius: 16px;
+    padding-left: 20px;
+    padding-right: 20px;  
+}
+
+.try{
+    padding-right: 50px;
+}
+
+#button{
+    padding-right: 25px;
+}
+
+.box-2{
+    display: flex;
+    /* flex-direction: column; */
+    padding-left: 12px;
+    /* gap:250px; */
+   
+}
+
+.brand-name{
+    padding-left: 500px;
+    color: green;
+    font-size: 25px;
+}
+
+.list-item{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    /* font-size: 15px; */
+    gap: 35px;
+    /* background-color: tomato; */
+    padding-top: 10px;
+    /* width: 600px; */
+    
+
+}
+
+.arrow{
+    width: 60px;
+   
+}
+.list-1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: blueviolet; */
+    /* padding: 8px; */
+    /* width:1200px; */
+    /* height: 70px; */
+   
+}
+.list-item-div{
+    /* background-color:beige; */
+    color: black;
+    /* padding: 12px; */
+}
+
+.card{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background-color: bisque;
+    color: black;
+    /* border: 0.034rem rgb(115, 69, 69) solid; */
+
+}
+.card-text-box{
+    background-color: bisque;
+}
+.card-text{
+    display: flex;
+    padding-top: 12px;
+    padding-left: 90px;
+    align-items:start;
+    font-size: 25px;
+    color: black;
+}
+
+.img-3{
+    width: 45px;
+    height: 45px;
+    /* border-radius: 25px; */
+}
+
+.p-box{
+    background-color: bisque;
+    /* border: 3px solid red; */
+   
+}
+.p-2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+   
+    
+}
+.p-text{
+    color: green;
+    font-size: 25px;
+    padding-bottom: 65px;
+}
+.p-3{
+     width: 50%;
+     padding: 40px;
+}
+.p{
+    color: black;
+    
+}
+
+.p-lorem{
+    padding-bottom: 25px;
+    color: black;
+    
+}
+.p-w{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    border: solid black 0.013rem;
+    gap: 15px;
+    border-radius: 8px;
+    height: 60px;
+    
+}
+.main-4-box{
+    display:grid;
+    grid-template-columns: 50% 50%;
+    column-gap: 55px;
+    row-gap: 20px;
+    /* border-radius: 8px; */
+
+}
+
+.fg{
+    /* background-color: aquamarine; */
+    padding-left: 150px;
+    width: 50%;
+}
+.app-logo{
+    /* width: 450px; */
+    /* height: 45px; */
+}
+
+/* -----------------------------Footer-------------------- */
+
+.main-footer{
+    background-color: antiquewhite;
+    color: black;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:80px;
+}
+
+.footer-logo{
+    
+}
+
+.footer-div{
+   
+}
+
+.footer-ul{
+ display: flex;
+    /* align-items: center; */
+    /* justify-content: center; */
+    flex-direction: row;
+    color: green;
+    gap: 10px;
+}
+
+.h5-get{
+    color: green;
+}
+
+/* ---------------------------details------------------------- */
+
+.main-detail-page{
+    background-color: bisque;
+    
+}
+
+.second-detail{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+  
+}
+.detail-200{
+    display: flex;
+    align-items: center;
+    /* justify-content: start; */
+    flex-direction: row;
+    gap: 25px;
+    /* background-color: aquamarine; */
+}
+.detail-ml{
+    background-color: azure;
+    border-radius: 5px;
+    padding: 5px;
+}
+.detail-ml-2{
+    background-color:aliceblue;
+    border-radius: 8px;
+    padding: 5px;
+}
+.detail-img{
+    padding: 90px;
+    /* background-color: yellow; */
+}
+
+.detail-main-text{
+    padding-left: 50px;
+    padding-right: 50px;
+    display: flex;
+     /*justify-content: center;
+    align-items: center;*/
+    flex-direction: column; 
+    
+    /* background-color: blue; */
+    gap: 30px;
+   
+}
+.detail-h3{
+    display: flex;
+    justify-content:start;
+    align-items: center;
+    font-size: 25px;
+    
+}
+.detail-1{
+    background-color: aliceblue;
+    width: 150px;
+    justify-content: space-between;
+    align-content: center;
+    display: flex;
+   
+
+}
+    
+.detail-add{
+    background-color: green;
+    width: 150px;
+    justify-content: center;
+    align-content: center;
+    display: flex;
+}
+.detail-cart{
+    /* justify-content:space-between; */
+    align-content: center;
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+}
+.details-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    /* width: 120px; */
+    padding-top: 15px;
+    gap: 8px;
+    /* background-color:brown; */
+
+}
+.small-image{
+    /* padding-left:   5px; */
+    width: 135px;
+}
+
+/* -----------------------back page------------------------------- */
+.main-back-btn{
+    /* background-color:rgb(220, 196, 255); */
+    padding-top: 12px;
+    padding-bottom: 12px;
+    
+}
+.back-arrow-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    color:green;
+    margin-left: 25px;
+    background-color:blanchedalmond;
+    width: 110px;
+    height: 50px;
+    border-radius: 12px;
+    font-size: 20px;
+    border: solid black 0.243px;
+}
+
+/* --------------------------small-card---------------------------- */
+.small-card-main{
+    display: flex;
+    justify-content: start;
+    /* align-items: center; */
+    /* background-color: red; */
+    width: 450px;
+    height: 200px;
+    color: black;
+    padding: 12px;
+    gap: 25px;
+}
+.small-card-img{
+    width: 180px;
+    height: 180px;
+    /* background-color: brown; */
+    /* border: soild black 3rem; */
+   
+}
+.small-card-imagee{
+     border-radius: 0.7rem;
+     background-color: rgb(21, 205, 0);
+     height: 175px;
+        /* border: soild black 3rem; */
+}
+
+.iomd{
+    background-color: green;
+    color: white;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 180px;
+    margin-top: 80px;
+}
+.smail-card-head{
+    /* background-color: blue; */
+    color: black;
+    width: 450px;
+    border: solid black 0.56px;
+    
+}
+.smail-card-title{
+    /* padding-left: 35px; */
+    padding:10px;
+}
+.gokhru{
+    text-decoration: solid;
+}
+
+.cart-img-box{
+    width: 400px;
+    height: 90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    /* padding: 20px; */
+}
+/* .cart-img{
+    width: 500px;
+    height: 100px;
+
+} */
+
+.main-cart-page{
+    /* background-color: rgb(196, 255, 219); */
+    
+    
+}
+.second-cart{
+    /* background-color: violet; */
+    width: 100%;
+}
+.ge{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    height: 1100px;
+    gap:300px;
+    
+}
+
+.cart-img-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 550px;
+    
+}
+.uj{
+    padding-left: 12px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 45px ;
+}
+
+.re{
+    /* display: flex;
+    gap: 65px; */
+    /* background-color: brown; */
+    color: black;    
+}
+
+.vb{
+    font-size: 25px;
+}
+
+.cart-img{
+    width: 400px;
+    /* height: 250px; */
+    /* background-color: blueviolet; */
+    border: solid black 0.342px;
+    /* padding-bottom: 34px; */
+    
+}
+.cart-img-d{
+    width: 400px;
+    height: 250px;
+}
