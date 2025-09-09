@@ -62,8 +62,7 @@ const Navbar = () => {
         <>
 
             <div className="first-box">
-                <h3 className="first-box-h3">Your first 5 minutes call is free.</h3>
-                {/* <button className="first-box-btn"><IoMdCall />Try Instant Free Call Now</button> */}
+                <h3>Your first 5 minutes call is free.</h3>
                 <div className="try">
                     <div className="first-box-btn">
                         <p><IoMdCall /></p>

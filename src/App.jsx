@@ -3,7 +3,9 @@ import Home from "./components/Home";
 import Forum from "./components/Forum";
 import Cart from "./components/Cart";
 import Small_card from "./components/Small_card";
+
 import { BrowserRouter,Routes,Route } from 'react-router-dom'
+
 const App = () => {
   return (
     <>

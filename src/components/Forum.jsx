@@ -14,7 +14,10 @@ import img_1 from "../../public/card1.jpg";
 import Card from "./Card";
 import img_2 from "../../public/card2.jpg";
 import Footer from "./Footer";
-
+import img_3 from "../../public/pre.png";
+import img_4 from "../../public/box-p.png";
+import img_6 from "../../public/GAP.png";
+import demo_1 from "../../public/demo.mp4";
 
 const Forum = () => {
     const [menu, setMenu] = useState(false);
@@ -65,7 +68,8 @@ const Forum = () => {
             <div className="xc">
 
                 <div className="first-box">
-                    <h3 className="first-box-h3">Your first 5 minutes call is free.</h3>
+                    {/* <div className="first-box-h3"><h3>Your first 5 minutes call is free.</h3></div> */}
+                    <h3>Your first 5 minutes call is free.</h3>
                     <div className="try">
                         <div className="first-box-btn">
                             <p><IoMdCall /></p>
@@ -147,14 +151,14 @@ const Forum = () => {
                     <div className="detail-img">
                         <img src={img_1} />
                         <div className="details-image">
-                           <img src={img_1}  className="small-image"/>
-                           <img src={img_1} className="small-image"/>
-                           <img src={img_1} className="small-image"/> 
+                            <img src={img_1} className="small-image" />
+                            <img src={img_1} className="small-image" />
+                            <img src={img_1} className="small-image" />
                         </div>
                     </div>
                     <div className="detail-main-text">
                         <h3 className="detail-h3">Amrutam Kuntal Care Hair Spa | Do-it-yourself Hair Treatment</h3>
-                        
+
                         <h5 className="detail-h5">Rs-649</h5>
                         <div className="detail-200">
                             <div className="detail-ml">200 ml</div>
@@ -174,7 +178,7 @@ const Forum = () => {
                 </div>
             </div>
 
-             <div className="card">
+            <div className="card">
                 <Card
                     title="Amrutam Kuntal care Spa | Do-it yourself Hair Treatment"
                     tittle="Rs 649.00 - 200 ml"
@@ -190,6 +194,63 @@ const Forum = () => {
                     tittle="Rs 649.00 - 200 ml"
                     img={img_1} />
             </div>
+
+            {/* <div className="voice-box">
+                <h4>Trust the voice</h4>
+                <div className=" voice-video">
+                    <Link to={demo_1}></Link>
+                </div>
+            </div> */}
+
+            <div className="demo_video_box">
+                {/* style={{ textAlign: "center", marginTop: "20px" }}> */}
+                <h2>Trust This Video</h2>
+                <video
+                    width="50%"
+                    controls
+                    autoPlay={true}
+                    muted
+                    loop
+                >
+                    <source src="/demo.mp4" type="video/mp4" />
+                    {/* Your browser does not support the video tag. */}
+                </video>
+            </div>
+
+            <div className="p-box">
+
+                <div className="p-2">
+                    <div className="p-3">
+                        <h2 className="p-text">Download Amrutam Ayurveda App Now</h2>
+                        <p className="p-lorem">Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, quam? Odit laudantium accusamus laboriosam sunt.</p>
+                        <div className="main-4-box">
+                            <div className="p-w">
+                                <img src={img_3} className="img-3" />
+                                <p className="p">Access To Prescriptions</p>
+                            </div>
+                            <div className="p-w">
+                                <img src={img_3} className="img-3" />
+                                <p className="p">Access To Prescriptions</p>
+                            </div>
+                            <div className="p-w">
+                                <img src={img_3} className="img-3" />
+                                <p className="p">Access To Prescriptions</p>
+                            </div>
+                            <div className="p-w">
+                                <img src={img_3} className="img-3" />
+                                <p className="p">Access To Prescriptions</p>
+                            </div>
+                            <div className="app-logo">
+                                <img src={img_6} />
+                            </div>
+                        </div>
+                    </div>
+                    <div className="fg">
+                        <img src={img_4} />
+                    </div>
+                </div>
+            </div>
+
 
             <Footer />
         </>
